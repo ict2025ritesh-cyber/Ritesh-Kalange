@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Family Tree</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .tree {
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        ul {
+            padding-top: 20px;
+            position: relative;
+        }
+
+        ul ul {
+            padding-top: 20px;
+        }
+
+        li {
+            list-style-type: none;
+            display: inline-block;
+            position: relative;
+            padding: 20px 5px 0 5px;
+        }
+
+        li::before, li::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 50%;
+            border-top: 2px solid #000;
+            width: 50%;
+            height: 20px;
+        }
+
+        li::after {
+            right: auto;
+            left: 50%;
+            border-left: 2px solid #000;
+        }
+
+        li:only-child::before,
+        li:only-child::after {
+            display: none;
+        }
+
+        li div {
+            border: 2px solid #000;
+            padding: 10px;
+            display: inline-block;
+            background: #f2f2f2;
+            border-radius: 5px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        a {
+            display: block;
+            margin-top: 20px;
+            font-size: 18px;
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Family Tree</h1>
+
+    <div class="tree">
+        <ul>
+            <li>
+                <div>Grandfather</div>
+                <ul>
+                    <li>
+                        <div>Father</div>
+                        <ul>
+                            <li><div>Me</div></li>
+                            <li><div>Brother</div></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <div>Uncle</div>
+                        <ul>
+                            <li><div>Cousin 1</div></li>
+                            <li><div>Cousin 2</div></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Hyperlink to MSBTE -->
+    <a href="https://msbte.org.in" target="_blank">
+        Visit MSBTE Website
+    </a>
+
+
+     <h2>Contact Information</h2>
+    <p><b><u>Name</u>:</b> <i>Ritesh Kalange
+    </i></p>
+    <address>
+        MET's Institute of Technology Polytechnic<br />
+        Bhujbal Knowledge City<br />
+        Department of Information Technology<br />
+        Email: ict2025ritesh@gmail.com
+<br />
+        Phone: xxxxxxxxxxxx
+    </address>
+
+</body>
+</html>
